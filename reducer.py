@@ -15,7 +15,7 @@ Run:  python reducer.py
 from __future__ import annotations
 
 import json
-from dataclasses import asdict, dataclass
+from dataclasses import dataclass
 
 # --- Verdict vocabulary (the only values the reducer may emit) -----------------
 RESOLVED_HIT = "resolved_hit"
