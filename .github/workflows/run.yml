@@ -1,0 +1,16 @@
+name: run-reducer
+
+on:
+  push:
+  workflow_dispatch:
+
+jobs:
+  run:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Run the reducer (stdlib only, no external deps)
+        run: python reducer.py
